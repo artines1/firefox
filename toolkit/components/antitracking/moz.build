@@ -44,6 +44,7 @@ XPCOM_MANIFESTS += [
 ]
 
 EXPORTS.mozilla = [
+    "ABPService.h",
     "AntiTrackingIPCUtils.h",
     "AntiTrackingRedirectHeuristic.h",
     "AntiTrackingUtils.h",
@@ -63,6 +64,7 @@ EXPORTS.mozilla = [
 ]
 
 UNIFIED_SOURCES += [
+    "ABPService.cpp",
     "AntiTrackingRedirectHeuristic.cpp",
     "AntiTrackingUtils.cpp",
     "ContentBlockingAllowList.cpp",

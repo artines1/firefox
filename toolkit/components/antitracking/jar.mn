@@ -13,3 +13,6 @@ toolkit.jar:
 
   # Separate StripOnShare list for parameters that are covered in the LGPL License
   content/global/antitracking/StripOnShareLGPL.json           (StripOnShareLists/LGPL/StripOnShareLGPL.json)
+
+  content/global/easylisttable/easylist.txt        (easylisttable/easylist.txt)
+  content/global/easylisttable/easyprivacy.txt     (easylisttable/easyprivacy.txt)
