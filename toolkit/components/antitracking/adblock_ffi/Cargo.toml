@@ -1,0 +1,12 @@
+[package]
+name = "adblock_ffi"
+version = "0.0.1"
+edition = "2021"
+authors = ["Tim Huang <tihuang@mozilla.com>"]
+license = "MPL-2.0"
+
+[dependencies]
+adblock = "0.12.0"
+nsstring = { path = "../../../../xpcom/rust/nsstring" }
+nserror = { path = "../../../../xpcom/rust/nserror" }
+thin-vec = { version = "0.2.1", features = ["gecko-ffi"] }

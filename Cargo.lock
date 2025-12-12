@@ -54,6 +54,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "adblock_ffi"
+version = "0.0.1"
+dependencies = [
+ "adblock",
+ "nserror",
+ "nsstring",
+ "thin-vec",
+]
+
+[[package]]
 name = "addr"
 version = "0.15.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2637,6 +2647,7 @@ dependencies = [
  "aa-stroke",
  "abridged_certs",
  "adblock",
+ "adblock_ffi",
  "audio_thread_priority",
  "audioipc2-client",
  "audioipc2-server",

@@ -10,6 +10,7 @@ with Files("**"):
 JAR_MANIFESTS += ["jar.mn"]
 
 DIRS += [
+    "adblock_ffi",
     "bouncetrackingprotection",
 ]
 
