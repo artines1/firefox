@@ -146,6 +146,9 @@ extern crate uritemplate_glue;
 extern crate urlpattern;
 extern crate urlpattern_glue;
 
+extern crate adblock;
+extern crate adblock_ffi;
+
 #[cfg(feature = "libz-rs-sys")]
 extern crate libz_rs_sys;
 
